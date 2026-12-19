@@ -1,0 +1,18 @@
+# Keputusan disetujui (melengkapi TDS; jika beda, dokumen ini berlaku)
+- SRS tidak tersedia. TDS jadi acuan.
+- categories, locations: kolom status ACTIVE/ARCHIVED.
+- Tabel baru idempotency_keys (total 15 tabel).
+- stock_movements: from_bucket, to_bucket (NULL = luar sistem).
+- sessions.session_id: collation utf8mb4_bin.
+- Endpoint: POST /api/items/:id/{damage,lost,repair}; PATCH /api/auth/me.
+- Adjustment: Admin saja. Petugas hanya arsip, tidak hapus permanen.
+- Peminjam isi borrow_date dan due_date. Satu transaksi boleh multi-lokasi.
+- Zona waktu Asia/Jakarta. Petugas: laporan operasional. Cancel hanya PENDING.
+- ERD-Final.md belum diperbarui; schema.sql acuan struktur.
+- Idempotency-Key juga wajib untuk returns, damage, lost, repair.
+- Adjustment tidak boleh mengubah saldo BORROWED.
+- Fitur lanjutan: laporan kehilangan perlu persetujuan Admin; stok berubah setelah disetujui.
+- Pengaturan bawaan: jeda minimal 0 hari, durasi maks 30 hari, peminjaman aktif/menunggu maks 5 per peminjam.
+- Petugas boleh mengubah tanggal saat approval (maks. durasi tetap berlaku; jeda minimal tidak berlaku).
+- Reset password: OTP 6 digit, berlaku 10 menit, maks. 5 percobaan, 3 permintaan per 15 menit.
+- Kondisi LOST saat pengembalian masih langsung mengubah stok (belum lewat persetujuan).

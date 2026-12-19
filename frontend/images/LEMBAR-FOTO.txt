@@ -1,0 +1,4 @@
+Latar halaman masuk, daftar, dan lupa password.
+Bawaan: auth-bg.svg (ilustrasi rak gudang).
+Ingin memakai foto sendiri: simpan sebagai auth-bg.jpg di folder ini. Foto otomatis dipakai di atas ilustrasi.
+Saran: 1920x1080 atau lebih, di bawah 400 KB, foto gudang/rak/ruang penyimpanan sekolah.

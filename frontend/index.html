@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Inventory</title>
+  <link rel="stylesheet" href="/vendor/inter/index.css">
+  <link rel="stylesheet" href="/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="guest">
+  <div id="scrim"></div>
+  <aside id="side" aria-label="Navigasi">
+    <div class="brand"><span class="logo" id="logo"></span><span>Smart Inventory</span></div>
+    <nav id="nav"></nav>
+    <div id="who"></div>
+  </aside>
+  <div class="shell">
+    <header id="top">
+      <button id="menu" type="button" aria-label="Buka menu"></button>
+      <ol id="crumbs"></ol>
+      <div id="tools"></div>
+    </header>
+    <main>
+      <div id="message" role="status"></div>
+      <div id="view"></div>
+    </main>
+  </div>
+  <dialog id="dialog"></dialog>
+  <script src="/vendor/chart/chart.umd.min.js"></script>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
